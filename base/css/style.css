@@ -38,3 +38,25 @@ div.title {
 div.fundamentals {
     line-height: 21px;
 }
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 1;
+    width: 100%;
+    font-size: 18px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px;
+}
