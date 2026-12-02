@@ -12,8 +12,6 @@ html {
     overflow-x: hidden
 }
 
-
-
 p {
     font-size: medium;
     width: 95%;
@@ -60,4 +58,21 @@ img {
     max-width: 1200px;
     margin: auto;
     padding: 15px;
+}
+
+summary {
+    font-size: medium;
+}
+
+.box {
+  height: 20%;
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #000000;
+  margin: 5%;
+  box-sizing: border-box;
+}
+
+details.sub {
+    margin: 10px
 }
