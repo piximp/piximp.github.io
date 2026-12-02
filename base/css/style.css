@@ -9,6 +9,7 @@ html {
     font-family: 'IBM Plex Mono';
     font-size: large;
     line-height: 5px;
+    overflow-x: hidden
 }
 
 
