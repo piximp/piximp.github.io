@@ -76,3 +76,9 @@ summary {
 details.sub {
     margin: 10px
 }
+
+.salawat {
+  font-family: 'Scheherazade New', 'Noto Naskh Arabic', serif;
+    font-size: medium;
+  line-height: 1;
+}
